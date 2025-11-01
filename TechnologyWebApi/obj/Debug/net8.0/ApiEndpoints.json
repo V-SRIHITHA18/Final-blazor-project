@@ -1,0 +1,102 @@
+[
+  {
+    "ContainingType": "TechnologyWebApi.Controllers.TechnologyController",
+    "Method": "GetAll",
+    "RelativePath": "api/Technology",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TechnologyWebApi.Controllers.TechnologyController",
+    "Method": "Get",
+    "RelativePath": "api/Technology/{techid}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "techid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TechnologyWebApi.Controllers.TechnologyController",
+    "Method": "Put",
+    "RelativePath": "api/Technology/{techid}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "techid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "technology",
+        "Type": "TechnologyLibrary.Models.Technology",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TechnologyWebApi.Controllers.TechnologyController",
+    "Method": "Delete",
+    "RelativePath": "api/Technology/{techid}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "techid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TechnologyWebApi.Controllers.TechnologyController",
+    "Method": "Post",
+    "RelativePath": "api/Technology/{token}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "token",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "technology",
+        "Type": "TechnologyLibrary.Models.Technology",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TechnologyWebApi.Controllers.TechnologyController",
+    "Method": "GetByLevel",
+    "RelativePath": "api/Technology/ByLevel/{level}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "level",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

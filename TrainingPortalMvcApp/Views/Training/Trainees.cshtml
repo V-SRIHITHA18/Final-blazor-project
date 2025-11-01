@@ -1,0 +1,51 @@
+﻿@model IEnumerable<TrainingPortalMvcApp.Models.Trainee>
+
+@{
+    ViewData["Title"] = "Trainees";
+}
+
+<h1>Trainees</h1>
+
+<p>
+    @* <a asp-action="Create">Create New</a> *@
+    @Html.ActionLink("Add Trainee", "CreateTrainee", new { tid = TempData["TrainingId"] })
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.TrainingId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.EmpId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Status)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.TrainingId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.EmpId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Status)
+            </td>
+                <td>
+                    @Html.ActionLink("Edit", "EditTrainee", new { tid = item.TrainingId, eid = item.EmpId }) |
+                    @Html.ActionLink("Details", "TraineeDetails", new { tid = item.TrainingId, eid = item.EmpId }) |
+                    @Html.ActionLink("Delete", "DeleteTrainee", new { tid = item.TrainingId, eid = item.EmpId }) |
+                    @Html.ActionLink("Status", "ByStatus", new { status = item.Status }) |
+                    @Html.ActionLink("EmployeeId", "ByEmployee", new { eid = item.EmpId }) |
+                    @Html.ActionLink("TrainingId", "ByTraining", new { tid = item.TrainingId })
+                </td>
+        </tr>
+}
+    </tbody>
+</table>

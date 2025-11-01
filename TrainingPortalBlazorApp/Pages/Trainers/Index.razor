@@ -1,0 +1,105 @@
+﻿@page "/trainers"
+
+<h3 class="page-title">List of Trainers</h3>
+<a class="create-btn" href="/trainers/create">+ Create New</a>
+
+@if (trainers == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <table class="emp-table">
+        <thead>
+            <tr>
+                <th>Trainer Id</th>
+                <th>Trainer Name</th>
+                <th>Trainer Type</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th colspan="4">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var trainer in trainers)
+            {
+                <tr>
+                    <td>@trainer.TrainerId</td>
+                    <td>@trainer.TrainerName</td>
+                    <td>@trainer.TrainerType</td>
+                    <td>@trainer.Email</td>
+                    <td>@trainer.Phone</td>
+                    <td><a class="action-link" href="/trainers/details/@trainer.TrainerId">Details</a></td>
+                    <td><a class="action-link" href="/trainers/edit/@trainer.TrainerId">Edit</a></td>
+                    <td><a class="action-link" href="/trainer/delete/@trainer.TrainerId">Delete</a></td>
+                    <td><a class="action-link" href="/trainers/type/@trainer.TrainerType">ByType</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        padding: 20px;
+    }
+
+    .page-title {
+        text-align: center;
+        color: #333;
+        background-color: #e0e0e0;
+        padding: 8px;
+        margin-bottom: 10px;
+    }
+
+    .create-btn {
+        display: inline-block;
+        background-color: #4CAF50;
+        color: white;
+        padding: 6px 12px;
+        text-decoration: none;
+        border-radius: 3px;
+        margin-bottom: 10px;
+    }
+
+        .create-btn:hover {
+            background-color: #45a049;
+        }
+
+    .emp-table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+    }
+
+        .emp-table th, .emp-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+        }
+
+        .emp-table th {
+            background-color: #d0e7ff;
+            color: #333;
+            text-align: left;
+        }
+
+        .emp-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .emp-table tr:hover {
+            background-color: #f1f1f1;
+        }
+
+    .action-link {
+        color: #007bff;
+        text-decoration: none;
+        margin-right: 5px;
+    }
+
+        .action-link:hover {
+            text-decoration: underline;
+        }
+</style>

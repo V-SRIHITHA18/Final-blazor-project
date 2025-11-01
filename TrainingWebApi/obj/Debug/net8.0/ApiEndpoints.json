@@ -1,0 +1,303 @@
+[
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "Get",
+    "RelativePath": "api/Trainee",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "Post",
+    "RelativePath": "api/Trainee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainee",
+        "Type": "TrainingLibrary.Models.Trainee",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "GetTrainee",
+    "RelativePath": "api/Trainee/{tid}/{eid}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "eid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "Put",
+    "RelativePath": "api/Trainee/{tid}/{eid}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "eid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "trainee",
+        "Type": "TrainingLibrary.Models.Trainee",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "Delete",
+    "RelativePath": "api/Trainee/{tid}/{eid}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "eid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "TraineesByEmployee",
+    "RelativePath": "api/Trainee/ByEmployee/{eid}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "eid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "TraineesByStatus",
+    "RelativePath": "api/Trainee/ByStatus/{status}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "TrainingsByTrainee",
+    "RelativePath": "api/Trainee/ByTraining/{tid}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "Post",
+    "RelativePath": "api/Trainee/Employee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employee",
+        "Type": "TrainingLibrary.Models.Employee",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "Get",
+    "RelativePath": "api/Training",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "Post",
+    "RelativePath": "api/Training",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "training",
+        "Type": "TrainingLibrary.Models.Training",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "Get",
+    "RelativePath": "api/Training/{trainingid}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainingid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "Put",
+    "RelativePath": "api/Training/{trainingid}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainingid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "training1",
+        "Type": "TrainingLibrary.Models.Training",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "Delete",
+    "RelativePath": "api/Training/{trainingid}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainingid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "TechnologiesinTraining",
+    "RelativePath": "api/Training/ByTechnology/{techid}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "techid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "TrainingsByTrainer",
+    "RelativePath": "api/Training/ByTrainer/{trainerid}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainerid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "Post",
+    "RelativePath": "api/Training/Technology",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "technology",
+        "Type": "TrainingLibrary.Models.Technology",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "Post",
+    "RelativePath": "api/Training/Trainer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainer",
+        "Type": "TrainingLibrary.Models.Trainer",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,109 @@
+﻿@page "/traineeindex/{TId:int}"
+
+<h3 class="page-title">Trainee List</h3>
+
+@if (Trainees == null)
+{
+    <p><em>Loading.......</em></p>
+}
+else
+{
+    <a class="back-link" href="/traineecreate/@TId">Create New</a>
+
+    <table class="table-style">
+        <thead>
+            <tr>
+                <th>Training Id</th>
+                <th>Employee Id </th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var trainee in Trainees)
+            {
+                <tr>
+                    <td>@trainee.TrainingId</td>
+                    <td>@trainee.EmpId</td>
+                    <td>@trainee.Status</td>
+                    <td>
+                        <a class="action-link" href="/trainee/details/@trainee.TrainingId/@trainee.EmpId">Details</a> |
+                        <a class="action-link" href="/trainee/edit/@trainee.TrainingId/@trainee.EmpId">Edit</a> |
+                        <a class="action-link" href="/trainee/delete/@trainee.TrainingId/@trainee.EmpId">Delete</a> |
+                        <a class="action-link" href="/trainee/ByStatus/@trainee.Status/@trainee.TrainingId">ByStatus</a> |
+                        <a class="action-link" href="/trainee/byemployee/@trainee.EmpId/@trainee.TrainingId">ByEmployee</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <br />
+    <a class="back-link" href="/trainings">Back to Training</a>
+}
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        padding: 20px;
+    }
+
+    .page-title {
+        text-align: center;
+        color: #333;
+        background-color: #e0e0e0;
+        padding: 8px;
+        margin-bottom: 15px;
+    }
+
+    .table-style {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+        background-color: #fff;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        overflow: hidden;
+    }
+
+        .table-style th, .table-style td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        .table-style th {
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+        .table-style tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .table-style tr:hover {
+            background-color: #f1f1f1;
+        }
+
+    .back-link {
+        display: inline-block;
+        margin-top: 10px;
+        color: #007bff;
+        text-decoration: none;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+    .action-link {
+        color: #007bff;
+        text-decoration: none;
+        margin-right: 5px;
+    }
+
+        .action-link:hover {
+            text-decoration: underline;
+        }
+</style>

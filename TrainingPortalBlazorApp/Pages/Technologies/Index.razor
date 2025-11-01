@@ -1,0 +1,101 @@
+﻿@page "/technologies"
+
+<h3 class="page-title">List of Technologies</h3>
+<a class="create-btn" href="/technologies/create">+ Create New</a>
+
+@if (technologies == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <table class="tech-table">
+        <thead>
+            <tr>
+                <th>Technology Id</th>
+                <th>Name</th>
+                <th>TechLevel</th>
+                <th>Duration</th>
+                <th colspan="4">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var tech in technologies)
+            {
+                <tr>
+                    <td>@tech.TechnologyId</td>
+                    <td>@tech.TechName</td>
+                    <td>@tech.TechLevel</td>
+                    <td>@tech.Duration</td>
+                    <td><a class="action-link" href="/technologies/details/@tech.TechnologyId">Details</a></td>
+                    <td><a class="action-link" href="/technologies/edit/@tech.TechnologyId">Edit</a></td>
+                    <td><a class="action-link" href="/technologies/delete/@tech.TechnologyId">Delete</a></td>
+                    <td><a class="action-link" href="/technologies/ByLevel/@tech.TechLevel">ByLevel</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        padding: 20px;
+    }
+
+    .page-title {
+        text-align: center;
+        color: #333;
+        background-color: #e0e0e0;
+        padding: 8px;
+    }
+
+    .create-btn {
+        display: inline-block;
+        background-color: #4CAF50;
+        color: white;
+        padding: 6px 12px;
+        text-decoration: none;
+        border-radius: 3px;
+        margin: 10px 0;
+    }
+
+        .create-btn:hover {
+            background-color: #45a049;
+        }
+
+    .tech-table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+    }
+
+        .tech-table th, .tech-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+        }
+
+        .tech-table th {
+            background-color: #cce5ff;
+            color: #333;
+            text-align: left;
+        }
+
+        .tech-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .tech-table tr:hover {
+            background-color: #f1f1f1;
+        }
+
+    a.action-link {
+        color: #007bff;
+        text-decoration: none;
+    }
+
+        a.action-link:hover {
+            text-decoration: underline;
+        }
+</style>

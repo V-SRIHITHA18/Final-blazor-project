@@ -1,0 +1,53 @@
+﻿@model IEnumerable<TrainingPortalMvcApp.Models.Technology>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.TechnologyId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TechName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TechLevel)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Duration)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.TechnologyId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TechName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TechLevel)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Duration)
+            </td>
+            <td>
+                @Html.ActionLink("Edit", "Edit", new { techid=item.TechnologyId }) |
+                    @Html.ActionLink("Details", "Details", new { techid = item.TechnologyId }) |
+                    @Html.ActionLink("Delete", "Delete", new { techid = item.TechnologyId })
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

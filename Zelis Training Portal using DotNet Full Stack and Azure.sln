@@ -1,0 +1,97 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeLibrary", "EmployeeLibrary\EmployeeLibrary.csproj", "{FD671A74-A3A8-46C1-98CD-9CA38DBCC2FC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TechnologyLibrary", "TechnologyLibrary\TechnologyLibrary.csproj", "{D3191BD8-7AAF-428E-A635-81798FB67B18}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrainerLibrary", "TrainerLibrary\TrainerLibrary.csproj", "{EC21CC5B-5966-47CE-A2A6-5F5394C3557D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrainingLibrary", "TrainingLibrary\TrainingLibrary.csproj", "{74741E04-E278-4B88-8A44-906F8BAE9FD0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeWebApi", "EmployeeWebApi\EmployeeWebApi.csproj", "{727E97BA-199A-4D79-AADA-26F55984FE0C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TechnologyWebApi", "TechnologyWebApi\TechnologyWebApi.csproj", "{AD77D544-A4F6-4700-98EE-702805CC09C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrainerWebApi", "TrainerWebApi\TrainerWebApi.csproj", "{DBC3E504-C992-4E51-93B7-E160D1FCF035}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrainingWebApi", "TrainingWebApi\TrainingWebApi.csproj", "{E95568E6-644A-49FE-A959-2FCB0EAEA95F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthenticationWebApi", "AuthenticationWebApi\AuthenticationWebApi.csproj", "{64CB3D52-46FA-48FB-9117-6B7B65A812EE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrainingApiGateway", "TrainingApiGateway\TrainingApiGateway.csproj", "{97E6DD7E-BA38-4B4C-B46E-2FBCC98B2FD6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserLibrary", "..\..\..\Users\SV018410\Downloads\Zelis-Blazor-Day 03\Day 03\DemoBlazorApp\UserLibrary\UserLibrary.csproj", "{2C15449A-0588-2FAD-99BC-B3E9865DF293}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserWebApi", "..\..\..\Users\SV018410\Downloads\Zelis-Blazor-Day 03\Day 03\DemoBlazorApp\UserWebApi\UserWebApi.csproj", "{A3291FF8-FC2D-2A4C-4195-B9537F87DBE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrainingPortalBlazorApp", "TrainingPortalBlazorApp\TrainingPortalBlazorApp.csproj", "{B7D61924-D4FA-4BFD-8734-AB3F4F50BE2D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD671A74-A3A8-46C1-98CD-9CA38DBCC2FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD671A74-A3A8-46C1-98CD-9CA38DBCC2FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD671A74-A3A8-46C1-98CD-9CA38DBCC2FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD671A74-A3A8-46C1-98CD-9CA38DBCC2FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3191BD8-7AAF-428E-A635-81798FB67B18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3191BD8-7AAF-428E-A635-81798FB67B18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3191BD8-7AAF-428E-A635-81798FB67B18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3191BD8-7AAF-428E-A635-81798FB67B18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC21CC5B-5966-47CE-A2A6-5F5394C3557D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC21CC5B-5966-47CE-A2A6-5F5394C3557D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC21CC5B-5966-47CE-A2A6-5F5394C3557D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC21CC5B-5966-47CE-A2A6-5F5394C3557D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{74741E04-E278-4B88-8A44-906F8BAE9FD0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74741E04-E278-4B88-8A44-906F8BAE9FD0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74741E04-E278-4B88-8A44-906F8BAE9FD0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74741E04-E278-4B88-8A44-906F8BAE9FD0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{727E97BA-199A-4D79-AADA-26F55984FE0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{727E97BA-199A-4D79-AADA-26F55984FE0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{727E97BA-199A-4D79-AADA-26F55984FE0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{727E97BA-199A-4D79-AADA-26F55984FE0C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD77D544-A4F6-4700-98EE-702805CC09C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD77D544-A4F6-4700-98EE-702805CC09C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD77D544-A4F6-4700-98EE-702805CC09C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD77D544-A4F6-4700-98EE-702805CC09C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBC3E504-C992-4E51-93B7-E160D1FCF035}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBC3E504-C992-4E51-93B7-E160D1FCF035}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBC3E504-C992-4E51-93B7-E160D1FCF035}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBC3E504-C992-4E51-93B7-E160D1FCF035}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E95568E6-644A-49FE-A959-2FCB0EAEA95F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E95568E6-644A-49FE-A959-2FCB0EAEA95F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E95568E6-644A-49FE-A959-2FCB0EAEA95F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E95568E6-644A-49FE-A959-2FCB0EAEA95F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{64CB3D52-46FA-48FB-9117-6B7B65A812EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64CB3D52-46FA-48FB-9117-6B7B65A812EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64CB3D52-46FA-48FB-9117-6B7B65A812EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64CB3D52-46FA-48FB-9117-6B7B65A812EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97E6DD7E-BA38-4B4C-B46E-2FBCC98B2FD6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97E6DD7E-BA38-4B4C-B46E-2FBCC98B2FD6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97E6DD7E-BA38-4B4C-B46E-2FBCC98B2FD6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97E6DD7E-BA38-4B4C-B46E-2FBCC98B2FD6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2C15449A-0588-2FAD-99BC-B3E9865DF293}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C15449A-0588-2FAD-99BC-B3E9865DF293}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C15449A-0588-2FAD-99BC-B3E9865DF293}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C15449A-0588-2FAD-99BC-B3E9865DF293}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3291FF8-FC2D-2A4C-4195-B9537F87DBE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3291FF8-FC2D-2A4C-4195-B9537F87DBE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3291FF8-FC2D-2A4C-4195-B9537F87DBE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3291FF8-FC2D-2A4C-4195-B9537F87DBE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7D61924-D4FA-4BFD-8734-AB3F4F50BE2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7D61924-D4FA-4BFD-8734-AB3F4F50BE2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7D61924-D4FA-4BFD-8734-AB3F4F50BE2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7D61924-D4FA-4BFD-8734-AB3F4F50BE2D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54815CC4-1198-4F7F-A76B-D12D3410DAA2}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,62 @@
+﻿@model IEnumerable<TrainingPortalMvcApp.Models.Training>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.TrainingId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TrainerId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TechnologyId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.StartDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.EndDate)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.TrainingId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TrainerId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TechnologyId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.StartDate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.EndDate)
+            </td>
+                <td>
+                    @Html.ActionLink("Edit", "Edit", new { trainingid = item.TrainingId }) |
+                    @Html.ActionLink("Details", "Details", new { trainingid = item.TrainingId }) |
+                    @Html.ActionLink("Delete", "Delete", new { trainingid = item.TrainingId }) |
+                    @Html.ActionLink("TrainingsByTrainer", "Trainings", new { trainerid = item.TrainerId }) |
+                    @Html.ActionLink("TechnologiesByTrainer", "Technologies", new { techid = item.TechnologyId }) |
+                    @Html.ActionLink("Trainee", "Trainees", new { tid = item.TrainingId }) |
+                </td>
+        </tr>
+}
+    </tbody>
+</table>

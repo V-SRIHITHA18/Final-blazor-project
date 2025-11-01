@@ -1,0 +1,92 @@
+﻿@page "/trainer/delete/{trainerid:int}"
+
+<h3 class="page-title">Delete Trainer</h3>
+
+<div class="form-group">
+    <label>Trainer ID:</label>
+    <label class="box-label">@trainer.TrainerId</label>
+</div>
+
+<div class="form-group">
+    <label>Trainer Name:</label>
+    <label class="box-label">@trainer.TrainerName</label>
+</div>
+
+<div class="form-group">
+    <label>Trainer Type:</label>
+    <label class="box-label">@trainer.TrainerType</label>
+</div>
+
+<div class="form-group">
+    <label>Email:</label>
+    <label class="box-label">@trainer.Email</label>
+</div>
+
+<div class="form-group">
+    <label>Phone:</label>
+    <label class="box-label">@trainer.Phone</label>
+</div>
+
+<button class="delete-btn" @onclick="DeleteTrainer">Delete</button>
+<br />
+<a class="back-link" href="/trainers">← Back to List</a>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        padding: 20px;
+    }
+
+    .page-title {
+        text-align: center;
+        color: #333;
+        background-color: #e0e0e0;
+        padding: 8px;
+        margin-bottom: 15px;
+    }
+
+    .form-group {
+        margin-bottom: 12px;
+    }
+
+    label {
+        display: inline-block;
+        width: 120px;
+        color: #333;
+    }
+
+    .box-label {
+        display: inline-block;
+        padding: 6px 8px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+        background-color: #fff;
+        min-width: 250px;
+    }
+
+    .delete-btn {
+        background-color: #4CAF50;
+        color: white;
+        padding: 6px 12px;
+        border: none;
+        border-radius: 3px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+        .delete-btn:hover {
+            background-color: #45a049;
+        }
+
+    .back-link {
+        display: inline-block;
+        margin-top: 10px;
+        color: #007bff;
+        text-decoration: none;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+</style>

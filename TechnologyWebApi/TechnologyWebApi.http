@@ -1,0 +1,6 @@
+@TechnologyWebApi_HostAddress = http://localhost:5013
+
+GET {{TechnologyWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

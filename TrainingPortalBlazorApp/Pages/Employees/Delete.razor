@@ -1,0 +1,90 @@
+﻿@page "/employees/delete/{eid:int}"
+
+<h3 class="page-title">Delete Employee</h3>
+
+<div class="form-group">
+    <label>Emp ID: </label>
+    <InputNumber @bind-Value="employee.EmpId" Disabled="true" />
+</div>
+
+<div class="form-group">
+    <label>Name: </label>
+    <InputText @bind-Value="employee.EmpName" Disabled="true" />
+</div>
+
+<div class="form-group">
+    <label>Designation: </label>
+    <InputText @bind-Value="employee.Designation" Disabled="true" />
+</div>
+
+<div class="form-group">
+    <label>Email: </label>
+    <InputText @bind-Value="employee.Email" Disabled="true" />
+</div>
+
+<div class="form-group">
+    <label>Phone: </label>
+    <InputText @bind-Value="employee.Phone" Disabled="true" />
+</div>
+
+<button class="delete-btn" @onclick="DeleteEmployee">Delete</button>
+<br />
+<a class="back-link" href="/employees">← Back to List</a>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        padding: 20px;
+    }
+
+    .page-title {
+        text-align: center;
+        color: #333;
+        background-color: #e0e0e0;
+        padding: 8px;
+    }
+
+    .form-group {
+        margin-bottom: 10px;
+    }
+
+    label {
+        display: inline-block;
+        width: 100px;
+        color: #333;
+    }
+
+    input {
+        padding: 5px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+        width: 250px;
+        background-color: #f1f1f1;
+    }
+
+    .delete-btn {
+        background-color: #4CAF50;
+        color: white;
+        padding: 6px 12px;
+        border: none;
+        border-radius: 3px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+        .delete-btn:hover {
+            background-color: #45a049;
+        }
+
+    .back-link {
+        display: inline-block;
+        margin-top: 10px;
+        color: #007bff;
+        text-decoration: none;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+</style>

@@ -1,0 +1,113 @@
+﻿@page "/trainers/edit/{trainerid:int}"
+
+<h3 class="page-title">Edit Trainer</h3>
+
+<EditForm Model="@trainer">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="form-group">
+        <label>Trainer ID:</label>
+        <label class="box-label">@trainer.TrainerId</label>
+    </div>
+
+    <div class="form-group">
+        <label>Trainer Name:</label>
+        <InputText class="input-box" @bind-Value="trainer.TrainerName" />
+        <ValidationMessage For="@(() => trainer.TrainerName)" />
+    </div>
+
+    <div class="form-group">
+        <label>Type:</label>
+        <InputSelect class="input-box" @bind-Value="trainer.TrainerType">
+            <option value="">Select Type</option>
+            <option value="I">Internal</option>
+            <option value="E">External</option>
+        </InputSelect>
+        <ValidationMessage For="@(() => trainer.TrainerType)" />
+    </div>
+
+    <div class="form-group">
+        <label>Email:</label>
+        <InputText class="input-box" @bind-Value="trainer.Email" />
+        <ValidationMessage For="@(() => trainer.Email)" />
+    </div>
+
+    <div class="form-group">
+        <label>Phone:</label>
+        <InputText class="input-box" @bind-Value="trainer.Phone" />
+        <ValidationMessage For="@(() => trainer.Phone)" />
+    </div>
+
+    <button class="save-btn" @onclick="UpdateTrainer">Save</button>
+</EditForm>
+
+<br />
+<a class="back-link" href="/trainers">← Back to List</a>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        padding: 20px;
+    }
+
+    .page-title {
+        text-align: center;
+        color: #333;
+        background-color: #e0e0e0;
+        padding: 8px;
+        margin-bottom: 15px;
+    }
+
+    .form-group {
+        margin-bottom: 12px;
+    }
+
+    label {
+        display: inline-block;
+        width: 120px;
+        color: #333;
+    }
+
+    .box-label {
+        display: inline-block;
+        padding: 6px 8px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+        background-color: #fff;
+    }
+
+    .input-box {
+        padding: 6px 8px;
+        width: 250px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+        display: inline-block;
+    }
+
+    .save-btn {
+        background-color: #4CAF50;
+        color: white;
+        padding: 6px 12px;
+        border: none;
+        border-radius: 3px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+        .save-btn:hover {
+            background-color: #45a049;
+        }
+
+    .back-link {
+        display: inline-block;
+        margin-top: 10px;
+        color: #007bff;
+        text-decoration: none;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+</style>

@@ -1,0 +1,6 @@
+@TrainerWebApi_HostAddress = http://localhost:5234
+
+GET {{TrainerWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

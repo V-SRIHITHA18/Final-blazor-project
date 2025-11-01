@@ -1,0 +1,99 @@
+﻿@page "/trainee/delete/{TId:int}/{eId:int}"
+
+<h3 class="page-title">Delete Trainee</h3>
+
+@if (trainee == null)
+{
+    <p><em>Loading.......</em></p>
+}
+else
+{
+    <div class="form-container">
+        <div class="form-group">
+            <label>Training ID:</label>
+            <input type="text" value="@trainee.TrainingId" class="input-box" readonly />
+        </div>
+
+        <div class="form-group">
+            <label>Employee ID:</label>
+            <input type="text" value="@trainee.EmpId" class="input-box" readonly />
+        </div>
+
+        <div class="form-group">
+            <label>Status:</label>
+            <input type="text" value="@trainee.Status" class="input-box" readonly />
+        </div>
+
+        <button class="delete-btn" @onclick="DeleteTrainee">Delete Trainee</button>
+        <br /><br />
+        <a class="back-link" href="/traineeindex/@TId">← Back to List</a>
+    </div>
+}
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        padding: 20px;
+    }
+
+    .page-title {
+        text-align: center;
+        color: #333;
+        background-color: #e0e0e0;
+        padding: 8px;
+        margin-bottom: 15px;
+    }
+
+    .form-container {
+        max-width: 600px;
+        margin: auto;
+        background-color: #fff;
+        padding: 20px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+    }
+
+    .form-group {
+        margin-bottom: 10px;
+    }
+
+    label {
+        display: inline-block;
+        width: 120px;
+        color: #333;
+    }
+
+    .input-box {
+        padding: 5px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+        width: 250px;
+        background-color: #fff;
+    }
+
+    .delete-btn {
+        background-color: #dc3545;
+        color: #fff;
+        padding: 6px 12px;
+        border: none;
+        border-radius: 3px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+        .delete-btn:hover {
+            background-color: #c82333;
+        }
+
+    .back-link {
+        display: inline-block;
+        margin-top: 10px;
+        color: #007bff;
+        text-decoration: none;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+</style>

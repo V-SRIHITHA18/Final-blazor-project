@@ -1,0 +1,87 @@
+﻿@page "/technologies/bylevel/{level}"
+
+<h3 class="page-title">Technologies by Level</h3>
+
+@if (technologies == null)
+{
+    <p><em>Loading....</em></p>
+}
+else
+{
+    <table class="tech-table">
+        <thead>
+            <tr>
+                <th>Technology ID</th>
+                <th>Tech Name</th>
+                <th>Level</th>
+                <th>Duration</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var tech in technologies)
+            {
+                <tr>
+                    <td>@tech.TechnologyId</td>
+                    <td>@tech.TechName</td>
+                    <td>@tech.TechLevel</td>
+                    <td>@tech.Duration</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<br />
+<a class="back-link" href="/technologies">← Back to List</a>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        padding: 20px;
+    }
+
+    .page-title {
+        text-align: center;
+        color: #333;
+        background-color: #e0e0e0;
+        padding: 8px;
+        margin-bottom: 15px;
+    }
+
+    .tech-table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+    }
+
+        .tech-table th, .tech-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+        }
+
+        .tech-table th {
+            background-color: #d0e7ff; 
+            color: #333;
+            text-align: left;
+        }
+
+        .tech-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .tech-table tr:hover {
+            background-color: #f1f1f1;
+        }
+
+    .back-link {
+        display: inline-block;
+        margin-top: 10px;
+        color: #007bff;
+        text-decoration: none;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+</style>

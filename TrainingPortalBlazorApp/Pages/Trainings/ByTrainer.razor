@@ -1,0 +1,90 @@
+﻿@page "/trainings/bytrainer/{trainerid:int}"
+
+<h3 class="page-title">Trainings by Trainer</h3>
+
+@if (trainings == null)
+{
+    <p><em>Loading.......</em></p>
+}
+else
+{
+    <table class="tech-table">
+        <thead>
+            <tr>
+                <th>Training ID</th>
+                <th>Trainer ID</th>
+                <th>Technology ID</th>
+                <th>Start Date</th>
+                <th>End Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var training in trainings)
+            {
+                <tr>
+                    <td>@training.TrainingId</td>
+                    <td>@training.TrainerId</td>
+                    <td>@training.TechnologyId</td>
+                    <td>@training.StartDate</td>
+                    <td>@training.EndDate</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <br />
+    <a class="back-link" href="/trainings">← Back to List</a>
+}
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        padding: 20px;
+    }
+
+    .page-title {
+        text-align: center;
+        color: #333;
+        background-color: #e0e0e0;
+        padding: 8px;
+        margin-bottom: 15px;
+    }
+
+    .tech-table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+    }
+
+        .tech-table th, .tech-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        .tech-table th {
+            background-color: #d0e7ff;
+            color: #333;
+            text-align: left;
+        }
+
+        .tech-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .tech-table tr:hover {
+            background-color: #f1f1f1;
+        }
+
+    .back-link {
+        display: inline-block;
+        margin-top: 10px;
+        color: #007bff;
+        text-decoration: none;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+</style>

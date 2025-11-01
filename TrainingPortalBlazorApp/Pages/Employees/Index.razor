@@ -1,0 +1,103 @@
+﻿@page "/employees"
+
+<h3 class="page-title">Employee List</h3>
+
+<a class="create-btn" href="/employees/create">+ Create New</a>
+
+@if (employees == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <table class="emp-table">
+        <thead>
+            <tr>
+                <th>Emp ID</th>
+                <th>Name</th>
+                <th>Designation</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th colspan="3">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var emp in employees)
+            {
+                <tr>
+                    <td>@emp.EmpId</td>
+                    <td>@emp.EmpName</td>
+                    <td>@emp.Designation</td>
+                    <td>@emp.Email</td>
+                    <td>@emp.Phone</td>
+                    <td><a class="action-link" href="/employees/details/@emp.EmpId">Details</a></td>
+                    <td><a class="action-link" href="/employees/edit/@emp.EmpId">Edit</a></td>
+                    <td><a class="action-link" href="/employees/delete/@emp.EmpId">Delete</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        padding: 20px;
+    }
+
+    .page-title {
+        text-align: center;
+        color: #333;
+        background-color: #e0e0e0;
+        padding: 8px;
+    }
+
+    .create-btn {
+        display: inline-block;
+        background-color: #4CAF50;
+        color: white;
+        padding: 6px 12px;
+        text-decoration: none;
+        border-radius: 3px;
+        margin-bottom: 10px;
+    }
+
+        .create-btn:hover {
+            background-color: #45a049;
+        }
+
+    .emp-table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+    }
+
+        .emp-table th, .emp-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+        }
+
+        .emp-table th {
+            background-color: #d9edf7; 
+            color: #333;
+            text-align: left;
+        }
+
+        .emp-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .emp-table tr:hover {
+            background-color: #f1f1f1;
+        }
+
+    .action-link {
+        color: #007bff;
+        text-decoration: none;
+    }
+
+        .action-link:hover {
+            text-decoration: underline;
+        }
+</style>

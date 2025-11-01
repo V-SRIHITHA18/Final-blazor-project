@@ -1,0 +1,102 @@
+[
+  {
+    "ContainingType": "TrainerWebApi.Controllers.TrainerController",
+    "Method": "GetAll",
+    "RelativePath": "api/Trainer",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainerWebApi.Controllers.TrainerController",
+    "Method": "Post",
+    "RelativePath": "api/Trainer/{token}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "token",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "trainer",
+        "Type": "TrainerLibrary.Models.Trainer",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainerWebApi.Controllers.TrainerController",
+    "Method": "Get",
+    "RelativePath": "api/Trainer/{trainerid}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainerid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainerWebApi.Controllers.TrainerController",
+    "Method": "Put",
+    "RelativePath": "api/Trainer/{trainerid}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainerid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "trainer",
+        "Type": "TrainerLibrary.Models.Trainer",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainerWebApi.Controllers.TrainerController",
+    "Method": "Delete",
+    "RelativePath": "api/Trainer/{trainerid}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainerid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainerWebApi.Controllers.TrainerController",
+    "Method": "GetByType",
+    "RelativePath": "api/Trainer/ByType/{Type}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "type",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

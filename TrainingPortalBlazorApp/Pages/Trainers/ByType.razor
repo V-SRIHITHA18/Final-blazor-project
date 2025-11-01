@@ -1,0 +1,90 @@
+﻿@page "/trainers/type/{Type}"
+
+<h3 class="page-title">Trainers by Type</h3>
+
+@if (trainers == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Trainer Id</th>
+                <th>Trainer Name</th>
+                <th>Trainer Type</th>
+                <th>Email</th>
+                <th>Phone</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var trnr in trainers)
+            {
+                <tr>
+                    <td>@trnr.TrainerId</td>
+                    <td>@trnr.TrainerName</td>
+                    <td>@trnr.TrainerType</td>
+                    <td>@trnr.Email</td>
+                    <td>@trnr.Phone</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <a class="back-link" href="/trainers">← Back to List</a>
+}
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        padding: 20px;
+    }
+
+    .page-title {
+        text-align: center;
+        color: #333;
+        background-color: #e0e0e0;
+        padding: 8px;
+        margin-bottom: 15px;
+    }
+
+    .styled-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+        background-color: #fff;
+    }
+
+        .styled-table th, .styled-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+            color: #333;
+        }
+
+        .styled-table th {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .styled-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        .styled-table tr:hover {
+            background-color: #ddd;
+        }
+
+    .back-link {
+        display: inline-block;
+        margin-top: 10px;
+        color: #007bff;
+        text-decoration: none;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+</style>
